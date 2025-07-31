@@ -6,7 +6,8 @@ import { PanelModule } from 'primeng/panel';
   selector: 'app-root',
   imports: [RouterOutlet, PanelModule],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrl: './app.component.css',
+  standalone: true
 })
 export class AppComponent {
   title = 'standalone-primeng';
