@@ -1,4 +1,4 @@
-# StandalonePrimeng
+A proof-of-concept for creating a custom ESLint rule using Typescript.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.5.
 
