@@ -1,0 +1,13 @@
+{
+  "name": "eslint-plugin-my-custom-plugin",
+  "version": "1.0.0",
+  "description": "Custom ESLint plugin for my project.",
+  "main": "index.js",
+  "keywords": ["eslint", "eslint-plugin", "angular", "custom"],
+  "author": "Your Name",
+  "license": "MIT",
+  "private": true,
+  "publishConfig": {
+    "access": "restricted"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "outDir": "./dist-custom-plugin",
+    "rootDir": "./custom-plugin/rules",
+    "composite": false,
+    "tsBuildInfoFile": null,
+    "strict": true,
+    "declaration": false,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": false,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "moduleResolution": "node",
+    "module": "commonjs",
+    "target": "es2022"
+  },
+  "include": ["./custom-plugin/rules/*.ts"]
+}

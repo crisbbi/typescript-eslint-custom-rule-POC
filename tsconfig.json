@@ -23,5 +23,7 @@
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true,
     "strictTemplates": true
-  }
+  },
+  "exclude": ["node_modules", "custom-plugin", "dist-custom-plugin"],
+  "include": ["src/**/*"]
 }

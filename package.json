@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "lint": "ng lint"
+    "lint": "ng lint",
+    "build-eslint-rules": "tsc -p tsconfig.eslint-rules.json"
   },
   "private": true,
   "dependencies": {
@@ -20,6 +21,8 @@
     "@angular/platform-browser-dynamic": "^18.2.4",
     "@angular/router": "^18.2.4",
     "@primeng/themes": "^18.0.0",
+    "@types/estree": "^1.0.8",
+    "eslint-plugin-my-custom-plugin": "file:custom-plugin",
     "primeng": "^18.0.0",
     "rxjs": "^7.4.0",
     "tslib": "^2.3.0",
@@ -32,6 +35,7 @@
     "@angular-eslint/eslint-plugin-template": "18.3.1",
     "@angular-eslint/schematics": "18.3.1",
     "@angular-eslint/template-parser": "18.3.1",
+    "@angular-eslint/utils": "^18.4.3",
     "@angular/cli": "^18.2.4",
     "@angular/compiler-cli": "^18.2.4",
     "@types/jasmine": "~3.10.0",
